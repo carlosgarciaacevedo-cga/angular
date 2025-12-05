@@ -1,0 +1,36 @@
+<section class="card">
+  <h2>Ejemplo Práctico: Lista de Tareas</h2>
+
+  <p>
+    Este ejemplo práctico muestra cómo Angular permite gestionar datos y 
+    actualizar la vista automáticamente.
+  </p>
+
+  <h3>Añadir una nueva tarea</h3>
+
+  <input 
+    type="text" 
+    placeholder="Escribe una tarea"
+    [(ngModel)]="nuevaTarea">
+
+  <button (click)="agregarTarea()">Agregar</button>
+
+  <h3>Tareas actuales</h3>
+
+  <ul>
+    <li *ngFor="let tarea of tareas; let i = index">
+      {{ tarea }}
+      <button (click)="eliminarTarea(i)">Eliminar</button>
+    </li>
+  </ul>
+
+  <p>Este ejercicio demuestra:</p>
+
+  <ul>
+    <li>Uso de variables en el componente</li>
+    <li>Enlace de datos <code>[(ngModel)]</code></li>
+    <li>Estructuras repetitivas <code>*ngFor</code></li>
+    <li>Manejo de eventos como <code>(click)</code></li>
+  </ul>
+</section>
+

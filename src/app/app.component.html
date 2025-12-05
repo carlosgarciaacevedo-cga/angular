@@ -1,0 +1,21 @@
+<header class="header">
+  <h1>Tutorial de Angular</h1>
+  <p>Asignatura: Desarrollo de Aplicaciones – Actividad 2</p>
+</header>
+
+<nav class="nav">
+  <a routerLink="" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
+  <a routerLink="/instalacion" routerLinkActive="activo">Instalación</a>
+  <a routerLink="/hola-mundo" routerLinkActive="activo">Hola Mundo</a>
+  <a routerLink="/componentes" routerLinkActive="activo">Componentes</a>
+  <a routerLink="/ejemplo-practico" routerLinkActive="activo">Ejemplo práctico</a>
+  <a routerLink="/conclusiones" routerLinkActive="activo">Conclusiones</a>
+</nav>
+
+<main class="contenido">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="footer">
+  Tutorial de Angular – Realizado por CARLOS GARCIA
+</footer>
